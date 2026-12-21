@@ -1,0 +1,34 @@
+[
+	{
+		"image": "images/work1-cover.jpg",
+		"title": "Feel the Bong",
+		"tags": "Branding ． Visual Identity",
+		"year": "2025",
+		"type": "branding",
+		"link": "work1.html"
+	},
+	{
+		"image": "images/work-soon.jpg",
+		"title": "Project 03",
+		"tags": "UI/UX Design ． Digital Product",
+		"year": "Coming soon",
+		"type": "uiux",
+		"link": "#"
+	},
+	{
+		"image": "images/work-soon.jpg",
+		"title": "Project 04",
+		"tags": "UI/UX Design",
+		"year": "Coming soon",
+		"type": "uiux",
+		"link": "#"
+	},
+	{
+		"image": "images/work2-cover.jpg",
+		"title": "Muu",
+		"tags": "Interactive Experience",
+		"year": "Coming soon",
+		"type": "interactive",
+		"link": "#"
+	}
+]

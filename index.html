@@ -1,0 +1,135 @@
+<!doctype html>
+<html>
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HAU's Portfolio 2</title>
+
+<!--original-->
+<link href="css/final.css" rel="stylesheet" type="text/css">
+<!--先載入 jQuery，再載入自己的 final.js（順序不能反）-->
+<script type="text/javascript" src="https://code.jquery.com/jquery-latest.min.js"></script>
+<script type="text/javascript" src="js/final.js"></script>
+</head>
+
+<body id="gototop">
+
+<!--header：logo＋nav＋漢堡選單-->
+<header>
+    <div class="bar">
+        <!--logo-->
+        <a class="logo" href="index.html">
+            <img src="images/logo.png" alt="HAU Portfolio">
+        </a>
+        <!--nav：內容由 final.js 用 .load() 載入 nav.html-->
+        <nav></nav>
+        <!--menu：手機版才出現的漢堡選單-->
+        <div class="menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</header>
+
+<!--hero-->
+<div class="hero">
+    <h1>Shaping ideas<br>into identities<br><em>people can use.</em></h1>
+    <div class="hero-side">
+        <p><span class="hi">Hi, I'm Ian <span class="fullname">(Hau En Tsai)</span>,</span> a design student from Taiwan working across Branding, UI/UX and Interactive Experiences.</p>
+        <div class="hero-btns">
+            <a class="btn" href="work1.html">View works <span>→</span></a>
+            <a class="link" href="#contact">Contact me</a>
+        </div>
+    </div>
+</div>
+
+<!--strip：一排色塊＋圖片-->
+<div class="strip">
+    <div class="tile photo-tile pink"><img src="images/work1-cover.jpg" alt=""></div>
+    <a class="tile text-tile blue" href="work1.html">
+        <small>Branding · 2025</small>
+        <h3>Feel the Bong</h3>
+        <small>Visual Identity</small>
+    </a>
+    <div class="tile dark-tile">
+        <!--米字形的圖案-->
+        <svg viewBox="0 0 100 100"><g stroke-width="12" stroke-linecap="butt"><line x1="50" y1="5" x2="50" y2="95"/><line x1="5" y1="50" x2="95" y2="50"/><line x1="18" y1="18" x2="82" y2="82"/><line x1="82" y1="18" x2="18" y2="82"/></g></svg>
+    </div>
+    <div class="tile photo-tile pink"><img src="images/profile.jpg" alt="Hau En Tsai"></div>
+    <div class="tile text-tile green">
+        <small>Interactive · 2025</small>
+        <h3>Muu</h3>
+        <small>Coming soon</small>
+    </div>
+    <div class="tile photo-tile blue"><img src="images/work2-cover.jpg" alt=""></div>
+</div>
+
+<!--about：三個領域-->
+<section id="about" class="about">
+    <div class="section-head">
+        <h2>Three fields, one<br><em>way of thinking.</em></h2>
+        <p>Every project starts from the same question: what should people feel, and what do they need to do?</p>
+    </div>
+
+    <div class="fields">
+        <div class="field pink">
+            <small>01 · Field</small>
+            <i class="shape half"></i>
+            <h3>Branding</h3>
+            <p>Brand strategy and identities with a clear point of view.</p>
+        </div>
+        <div class="field green">
+            <small>02 · Field</small>
+            <i class="shape dots"><b></b><b></b><b></b><b></b></i>
+            <h3>UI/UX Design</h3>
+            <p>Interfaces and flows that are simple to use.</p>
+        </div>
+        <div class="field blue">
+            <small>03 · Field</small>
+            <i class="shape star">✳</i>
+            <h3>Interactive</h3>
+            <p>Installations and experiences you can play with.</p>
+        </div>
+    </div>
+</section>
+
+<!--works：作品卡片由 js/works.json 產生-->
+<section id="works" class="works">
+    <div class="section-head">
+        <h2>Selected<br><em>works.</em></h2>
+        <p>Click a category to see the projects. Finished projects open a detail page.</p>
+    </div>
+
+    <!--aside：分類頁籤，data-file 要對到 works.json 的 type-->
+    <aside>
+        <div class="list" data-file="all">All</div>
+        <div class="list" data-file="branding">Branding</div>
+        <div class="list" data-file="uiux">UI/UX</div>
+        <div class="list" data-file="interactive">Interactive</div>
+    </aside>
+
+    <!--article：四個 content 對應四個頁籤-->
+    <article>
+        <!--content-->
+        <div class="content"></div>
+        <!--content-->
+        <div class="content"></div>
+        <!--content-->
+        <div class="content"></div>
+        <!--content-->
+        <div class="content"></div>
+    </article>
+</section>
+
+<!--totop-->
+<div class="totopbt">
+    <a href="#gototop">↑</a>
+</div>
+
+<!--footer（內容由 footer.html 載入）-->
+<footer id="contact"></footer>
+
+</body>
+</html>
