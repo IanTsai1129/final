@@ -345,11 +345,12 @@ section{
     background: var(--dark);
 }
 
-.star{
-    font-style: normal;
-    font-size: 48px;
-    line-height: 40px;
-    text-align: center;
+/*米字：用 SVG 畫，避免 iPhone 把符號變成 emoji*/
+.star svg{
+    display: block;
+    width: 100%;
+    height: 100%;
+    stroke: var(--dark);
 }
 
 
