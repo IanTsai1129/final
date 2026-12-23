@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Noto+Sans+TC:wght@400;500;700&display=swap');
 
-/* ===== 顏色和字體：整個網站都在這裡改 ===== */
+/* ===== 顏色和字體 ===== */
 :root{
     --bg: #ffffff;            /* 背景 */
     --text: #0d0d0d;          /* 主要文字、按鈕 */
